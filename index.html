@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Akhirat Jatim - Portal Berita & Portofolio Digital</title>
+    <meta name="description" content="Platform digital modern untuk portal berita, database portofolio, dan informasi kegiatan Project Akhirat Jatim">
+    <meta name="keywords" content="Project Akhirat Jatim, berita, portofolio, kegiatan, teknologi, pendidikan">
+    
+    <meta property="og:title" content="Project Akhirat Jatim - Portal Berita & Portofolio Digital">
+    <meta property="og:description" content="Platform digital modern untuk portal berita, database portofolio, dan informasi kegiatan">
+    
+    <meta name="twitter:title" content="Project Akhirat Jatim - Portal Berita & Portofolio Digital">
+    <meta name="twitter:description" content="Platform digital modern untuk portal berita, database portofolio, dan informasi kegiatan">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #1e40af;
+            --secondary-color: #3b82f6;
+            --bg-dark: #0a0a0a;
+            --text-light: #e5e7eb;
+        }
+    }
+
+    @layer base {
+        body {
+            background-image: url('https://image2url.com/images/1763880257433-cc230414-1432-4327-822b-cc41a5236681.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: -1;
+        }
+    }
+
+    @layer components {
+        .site-logo {
+            width: 50px;
+            height: 50px;
+            background-image: url('https://image2url.com/images/1763882492963-e2c16863-53d4-4ffb-ba24-f97ea0024872.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        
+        .glow-blue {
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/LoginModal.js"></script>
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/HeroSection.js"></script>
+    <script type="text/babel" src="components/NewsPreview.js"></script>
+    <script type="text/babel" src="components/PortfolioPreview.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
